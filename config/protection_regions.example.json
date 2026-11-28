@@ -1,0 +1,11 @@
+{
+  "example_only": true,
+  "coordinate_system": "normalized_0_to_1_origin_top_left",
+  "regions": [
+    {
+      "name": "building_01",
+      "category": "buildings",
+      "points": [[0.10, 0.10], [0.30, 0.10], [0.32, 0.28], [0.12, 0.30]]
+    }
+  ]
+}

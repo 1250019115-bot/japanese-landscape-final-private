@@ -1,0 +1,181 @@
+{
+  "size": [
+    3840,
+    2160
+  ],
+  "mode": "RGBA",
+  "format": "PNG",
+  "native_4k_render": false,
+  "method": "Direct 4K material and chroma masks over prior accepted 2x art; no full-frame resampling of material edits.",
+  "geometry_config_sha256": "dd1812222816407d563f6d08527b1621ada0148a100846d61d937f9a913cde29",
+  "views": {
+    "axo": {
+      "material_changed": 1136822,
+      "line_changed": 69312,
+      "line_pixels_kept_as_neutral_edge": 17978,
+      "alpha_changes": 0,
+      "material_checks": {
+        "outside_scope": 0,
+        "complete_geometry_guard": 0
+      },
+      "line_checks": {
+        "outside_scope": 0,
+        "outside_line_permission": 0
+      },
+      "final_checks": {
+        "outside_scope": 0,
+        "geometry_outside_auxiliary_permission": 0,
+        "existing_landscape_layers": 0,
+        "ground_outside_auxiliary_permission": 0
+      },
+      "files": {
+        "axo_b_3840x2160.png": {
+          "sha256": "9fa90b7e53a53c9f35d6d02e50b492a49cc6596d00d13d63ae25fdc2d7ccac3d",
+          "bytes": 2811775
+        },
+        "axo_geometry_guard.png": {
+          "sha256": "9ad0618b78fe946dfe20a8e4148d89abb9b2eb8e607fcce52bf8be3ee98a0f26",
+          "bytes": 69544
+        },
+        "axo_material_authorized.png": {
+          "sha256": "cf2d8d225e2d66d64ac7dc35d4b999582d02aa01ee0eeb475e2cbfe8802fb486",
+          "bytes": 40433
+        },
+        "axo_auxiliary_line_authorized.png": {
+          "sha256": "db1a16b0326c8f972c5c255af90a08f0f853b47bf0f5190b464225a1be4bca17",
+          "bytes": 45717
+        },
+        "axo_ground_datum.png": {
+          "sha256": "ac8de41cbf19947489b8b70a37b158cd13854ef0c075857431cf48d4d5cef619",
+          "bytes": 8119
+        }
+      }
+    },
+    "plan": {
+      "material_changed": 1204838,
+      "line_changed": 186575,
+      "line_pixels_kept_as_neutral_edge": 109057,
+      "alpha_changes": 0,
+      "material_checks": {
+        "outside_scope": 0,
+        "complete_geometry_guard": 0
+      },
+      "line_checks": {
+        "outside_scope": 0,
+        "outside_line_permission": 0
+      },
+      "final_checks": {
+        "outside_scope": 0,
+        "geometry_outside_auxiliary_permission": 0,
+        "existing_landscape_layers": 0,
+        "ground_outside_auxiliary_permission": 0
+      },
+      "files": {
+        "plan_b_3840x2160.png": {
+          "sha256": "b05c9f4b074b82c8838c32bd40ba18ecba01465e47559cf536bae5b301686f38",
+          "bytes": 3043761
+        },
+        "plan_geometry_guard.png": {
+          "sha256": "54f0f39f64bbe161b903081650e55d79d3e956d29c16601c2b69155da4ea4efa",
+          "bytes": 53456
+        },
+        "plan_material_authorized.png": {
+          "sha256": "12a23b260d0bcda2f040e7524094e4458c72efbcccafc4bdfd1cecfb9fcda613",
+          "bytes": 34018
+        },
+        "plan_auxiliary_line_authorized.png": {
+          "sha256": "7bcf9af8ba6048ec179629d27ae530d864acf98f479b53f7af4655e7d05b1e0a",
+          "bytes": 90811
+        },
+        "plan_ground_datum.png": {
+          "sha256": "ac8de41cbf19947489b8b70a37b158cd13854ef0c075857431cf48d4d5cef619",
+          "bytes": 8119
+        }
+      }
+    },
+    "section_01": {
+      "material_changed": 469688,
+      "line_changed": 18639,
+      "line_pixels_kept_as_neutral_edge": 18638,
+      "alpha_changes": 0,
+      "material_checks": {
+        "outside_scope": 0,
+        "complete_geometry_guard": 0
+      },
+      "line_checks": {
+        "outside_scope": 0,
+        "outside_line_permission": 0
+      },
+      "final_checks": {
+        "outside_scope": 0,
+        "geometry_outside_auxiliary_permission": 0,
+        "existing_landscape_layers": 0,
+        "ground_outside_auxiliary_permission": 0
+      },
+      "files": {
+        "section_01_b_3840x2160.png": {
+          "sha256": "2c4a785645a4b639577334cc08ff25124dee9d14ed242c1fc5da8d7c1cc20fb6",
+          "bytes": 1089265
+        },
+        "section_01_geometry_guard.png": {
+          "sha256": "524876697e86ae7ebbbc653da9f9fa47bc53e96b38aafae55ce536cf1537b328",
+          "bytes": 18267
+        },
+        "section_01_material_authorized.png": {
+          "sha256": "a13221bc551ff832e1d99ea25e294f14f34dff040412619375250d96e3674fca",
+          "bytes": 15443
+        },
+        "section_01_auxiliary_line_authorized.png": {
+          "sha256": "2ef8e0bca29d7d9de2158cb82ecc6884fcf37b4e9215fd4f95715174ef40694d",
+          "bytes": 8321
+        },
+        "section_01_ground_datum.png": {
+          "sha256": "749b0173d3dce578ce350d43cd12f425aa70b7968105fc120c45382900b4f093",
+          "bytes": 8178
+        }
+      }
+    },
+    "section_02": {
+      "material_changed": 281633,
+      "line_changed": 10320,
+      "line_pixels_kept_as_neutral_edge": 10320,
+      "alpha_changes": 0,
+      "material_checks": {
+        "outside_scope": 0,
+        "complete_geometry_guard": 0
+      },
+      "line_checks": {
+        "outside_scope": 0,
+        "outside_line_permission": 0
+      },
+      "final_checks": {
+        "outside_scope": 0,
+        "geometry_outside_auxiliary_permission": 0,
+        "existing_landscape_layers": 0,
+        "ground_outside_auxiliary_permission": 0
+      },
+      "files": {
+        "section_02_b_3840x2160.png": {
+          "sha256": "a8b15028ad14864f96fadb37af35919e9bffab671a0aa776e79d903e3ed297f2",
+          "bytes": 1056795
+        },
+        "section_02_geometry_guard.png": {
+          "sha256": "d37491c592fe3b91c2680a308c7b6cb0386c1005f5cfe7d6590dc47921c22eb6",
+          "bytes": 19170
+        },
+        "section_02_material_authorized.png": {
+          "sha256": "8c2a091aa6071edb99f6d11957103975640b49037de07cf8c6723a5bb3ac71b9",
+          "bytes": 15859
+        },
+        "section_02_auxiliary_line_authorized.png": {
+          "sha256": "85cdf877ad1a95b2c957b679eba08fafd6a6bbe309e30d28f7f392a4aa7f075b",
+          "bytes": 8377
+        },
+        "section_02_ground_datum.png": {
+          "sha256": "db5581ce2bdbb622114ba761724c0dbd35827c981636a8163b394ba350c30218",
+          "bytes": 8176
+        }
+      }
+    }
+  }
+}

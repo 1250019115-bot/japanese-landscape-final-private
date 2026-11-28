@@ -1,0 +1,141 @@
+{
+  "view": "axo",
+  "status": "visually_accepted",
+  "accepted_date": "2026-11-27",
+  "decision": "G-05 第一版 AXO 课程效果图通过整体视觉验收，结束 AXO 深化，准予正式导出。",
+  "accepted": {
+    "path": "outputs/previews/axo_v25/deepening_g05_01/g05_axo_course_candidate.png",
+    "sha256": "70fe8ce2594c5a7a274eae2e87b9d032a030d9f643ff948a9997f5259ce81a22"
+  },
+  "work_reference": {
+    "path": "outputs/previews/axo_v25/deepening_f06_01/axo_f06_e27_art_candidate.png",
+    "sha256": "5d6e0dbea7c313a875798e3d25ee7fbf148ee8c29a3e0504630fee6c285dfd03"
+  },
+  "evidence": [
+    {
+      "path": "config/axo_v25_g01_01/g01_consolidated_authorization.json",
+      "sha256": "b8b531f33a4b4b02729d21f2af40a9834509348a99c559f755af4a95ff191c7d"
+    },
+    {
+      "path": "config/axo_v25_g02_01/g02_consolidated_authorization.json",
+      "sha256": "3b2b4dd2897497c38f86ac0e16a30cba38828621d00522732509f4a98dbdb77e"
+    },
+    {
+      "path": "config/axo_v25_g04_01/g04_concept_and_execution_audit.json",
+      "sha256": "0c2ed0f88f011f9781cd0346274f739ae007b220570348f16d8aa15be529b5bd"
+    },
+    {
+      "path": "config/axo_v25_g05_01/g05_assembly_and_visual_review.json",
+      "sha256": "c975f0b497bbb51dae1a16e59a1d7accb458fc930f38b2b516bfa0202349232a"
+    }
+  ],
+  "work_scope": {
+    "path": "outputs/protected/axo_v25/deepening_g05_01/authorized_total.png",
+    "sha256": "36a843c7f9d5ad6e61b0f95f598723c730ce908c00e68b9b4def56928ba7c1cd",
+    "area_px": 13607
+  },
+  "work_delta": {
+    "path": "outputs/protected/axo_v25/deepening_g05_01/changed_rgba.png",
+    "sha256": "1eb5083e44ebf3f10bf74c8a604d24be78c4956d63ee4f55c5f3618528891ea1",
+    "area_px": 12540
+  },
+  "locks": {
+    "retained": {
+      "path": "outputs/protected/axo_v25/deepening_g05_01/retained.png",
+      "sha256": "5c95ffea0d292f4229f9a95d0a999b235d4665aa2372c43e69a359b5ef7dd317",
+      "area_px": 388939
+    },
+    "absolute": {
+      "path": "outputs/protected/axo_v25/deepening_g01_01/absolute_protection.png",
+      "area_px": 367897,
+      "sha256": "f854751118e7515956b068572d1a0df4c0018c85b99b48234ea521d06a5ffb89",
+      "bounds_xyxy_exclusive": [
+        463,
+        147,
+        1500,
+        993
+      ]
+    },
+    "circulation": {
+      "path": "outputs/protected/axo_v25/deepening_g01_01/circulation_protection.png",
+      "area_px": 28758,
+      "sha256": "d6901ec44e7a517984fae0f4ed59190bcaa10da3b27e5667528081959f4e1bb0",
+      "bounds_xyxy_exclusive": [
+        607,
+        333,
+        1320,
+        783
+      ]
+    },
+    "additional_circulation": {
+      "path": "outputs/protected/axo_v25/deepening_g02_01/additional_circulation_reserve.png",
+      "area_px": 4374,
+      "sha256": "785864c26adc0f7dd57a9b40e1345efdf53245d58d9a3d151ece0aa89edeedc7",
+      "bounds_xyxy_exclusive": [
+        805,
+        376,
+        1366,
+        740
+      ],
+      "coordinates": "config/axo_v25_g02_01/additional_circulation_reserve_coordinates.json",
+      "coordinates_sha256": "1acd4c5011cf31b96a960ae6d6127daba489e36ddd32935594169518bcae0222"
+    },
+    "reference_lines": {
+      "path": "outputs/protected/axo_v25/deepening_g01_01/protected_reference_lines.png",
+      "area_px": 20613,
+      "sha256": "7c3e499ea8070d757d00cc1ae37e9e39b355d1c4c55e3b1c7cfb90adfb33d3c5",
+      "bounds_xyxy_exclusive": [
+        463,
+        182,
+        1500,
+        991
+      ]
+    },
+    "west_and_primary_hold": {
+      "path": "outputs/protected/axo_v25/deepening_g04_01/unchanged_west_and_main_corridor.png",
+      "area_px": 12262,
+      "sha256": "f5331fb29587dc4bc2f8087ddede15e7e3b0b4b430a9ac342d22f4aadb292f0d"
+    },
+    "f07_reference": {
+      "path": "outputs/protected/axo_v25/deepening_g01_01/prior_f07_candidate_reference.png",
+      "area_px": 587,
+      "sha256": "daebdaf3d159be3a5e88ad4d1a8e7cec0bad83445ed27acee0ed5a5725501d98",
+      "bounds_xyxy_exclusive": [
+        868,
+        582,
+        914,
+        628
+      ]
+    }
+  },
+  "tier2": {
+    "conditional": {
+      "path": "outputs/protected/axo_v25/deepening_g01_01/level2_conditional.png",
+      "area_px": 4142,
+      "sha256": "a09192ef78af8442a8ab969eaeffefd66254bdff23a3090eda83287999238cbd",
+      "bounds_xyxy_exclusive": [
+        735,
+        254,
+        1333,
+        796
+      ]
+    },
+    "used": {
+      "path": "outputs/protected/axo_v25/deepening_g05_01/tier2_used.png",
+      "sha256": "d374aedeccc6553922db66281cff71a7f81cdb582b92105af2500c3ad111757d",
+      "area_px": 414
+    }
+  },
+  "source": {
+    "path": "inputs/axo_original_rhino.png",
+    "sha256": "c3608a7d5a9d5e4fa3136b207b224b672b511646bb0cb9efd28ab6e969031cae"
+  },
+  "transform": {
+    "path": "config/axo_transform.json",
+    "sha256": "e358743dd7dda73ca82f09d01f7b4ba0ed694293683622f83471c8522eda65b9"
+  },
+  "regions": {
+    "path": "config/axo_regions.json",
+    "sha256": "d9ef79dc53e9303700945aa396fe951af153cf97e32ffaaa22f51bc6cda0cdd9"
+  }
+}

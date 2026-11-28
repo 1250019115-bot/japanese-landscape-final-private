@@ -1,0 +1,24 @@
+{
+  "source": {
+    "path": "outputs/previews/axo_v25/deepening_g05_01/g05_axo_course_candidate.png",
+    "sha256": "70fe8ce2594c5a7a274eae2e87b9d032a030d9f643ff948a9997f5259ce81a22"
+  },
+  "output_sha256": "2f400c09e16c009c47e5721aaf461ef903568b9864444f3b4501dbca86f6b693",
+  "pixels_changed": 300882,
+  "building_material_pixels_changed": 289461,
+  "landscape_pixels_changed": 11421,
+  "guard_differences": {
+    "outside_scope": 0,
+    "building_outer_band": 0,
+    "road_boundary_and_hold": 0,
+    "other_hard_geometry": 0
+  },
+  "alpha_changes": 0,
+  "course_zip_sha256": {
+    "Japanese_Landscape_Reusable_Skill.zip": "5ea201f98988845306e0412f81d174f285ee1a388bef82dd734104d6b8f6bc46",
+    "japanese_landscape_render_project_v2.5.zip": "f8ef8673cd0d9ebaf37937b73597ebb6dce9f60ad07e045acb1b9681db748310",
+    "Japanese_Landscape_4K_Art_PNGs.zip": "32e4806325b2bb1f488608b064cc86523001567073a273d6696e14c13e5737c1",
+    "Japanese_Landscape_Course_Final.zip": "bb0e8317dace9106f39b6e6137efee57ac982396b28ac4d2389dcc766441e13d",
+    "japanese_landscape_render_skill_AXO_G05_release.zip": "59453c7b698af0e033e7253232d4eccb4a576ba11d91ef2de7c1022e51552631"
+  }
+}

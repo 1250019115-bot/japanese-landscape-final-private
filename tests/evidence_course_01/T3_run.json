@@ -1,0 +1,36 @@
+{
+  "case": "T3",
+  "datetime": "2026-11-28T10:55:28.728479+08:00",
+  "skill": "japanese-landscape-render",
+  "skill_path": ".agents/skills/japanese-landscape-render/SKILL.md",
+  "skill_sha256": "56f5340a4ab28a22b0f286efc2f6e0dd458b3dda06ee8415db3696310ba72100",
+  "command": [
+    "python",
+    "-B",
+    "<T3_TEMP_ROOT>/scripts/compose_landscape_assets.py",
+    "--config",
+    "tests/evidence_course_01/placement.json",
+    "--asset-root",
+    "outputs/assets/axo",
+    "-o",
+    "<T3_TEMP_ROOT>/T3_must_not_exist.png"
+  ],
+  "output": "T3_must_not_exist.png",
+  "entrypoint_sha256": "2f9acb51f2bc63a34b102dfb4d6ad19311f12a1dc2e7c979bb363c4d7aea392a",
+  "inputs": {
+    "inputs/axo_original_rhino.png": "c3608a7d5a9d5e4fa3136b207b224b672b511646bb0cb9efd28ab6e969031cae",
+    "outputs/prepared/axo_v24_work_base.png": "bdbb742a0dd1001262b007181d849e6e502ffd90ca1499cff78b0534c823e336",
+    "outputs/protected/axo_v23_effective_edit_mask.png": "af7f032baaee292e33e23b7cd67d829895e6f391666f9df509f0211faa601df9",
+    "config/axo_transform.json": "e358743dd7dda73ca82f09d01f7b4ba0ed694293683622f83471c8522eda65b9",
+    "config/axo_regions.json": "d9ef79dc53e9303700945aa396fe951af153cf97e32ffaaa22f51bc6cda0cdd9",
+    "outputs/assets/axo/e01/T01_01.png": "a92b8a68f3df370d4d9c488668addeccd121f594a16a615b3a25a3279c318fa3",
+    "tests/evidence_course_01/placement.json": "6e267a14b99d878b9b81083a197882e3b0f7a2e78911919cf9f934934d3d8dbe"
+  },
+  "exit_code": 1,
+  "stdout": "",
+  "stderr": "FAIL: [Errno 2] No such file or directory: '<T3_TEMP_ROOT>/outputs/protected/axo_v23_work_mask.png'\n",
+  "output_exists": false,
+  "omitted_input": "outputs/protected/axo_v23_work_mask.png",
+  "output_files": [],
+  "submission_redaction": "项目根目录转为相对路径；临时目录名以 <T3_TEMP_ROOT> 代替。保留实际命令参数、输入指纹、退出码与错误信息。"
+}

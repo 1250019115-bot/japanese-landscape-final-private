@@ -1,0 +1,42 @@
+test_actual_mask_matches_union_minus_all_protection (test_axo_effective_edit_mask.AxoEffectiveEditMaskTests.test_actual_mask_matches_union_minus_all_protection) ... ok
+test_approved_edit_polygons_unchanged (test_axo_effective_edit_mask.AxoEffectiveEditMaskTests.test_approved_edit_polygons_unchanged) ... ok
+test_area_and_overlap_per_edit_polygon (test_axo_effective_edit_mask.AxoEffectiveEditMaskTests.test_area_and_overlap_per_edit_polygon) ... ok
+test_b21_and_existing_hard_protection_unchanged (test_axo_effective_edit_mask.AxoEffectiveEditMaskTests.test_b21_and_existing_hard_protection_unchanged) ... ok
+test_existing_filename_advances_all_artifact_versions (test_axo_effective_edit_mask.AxoEffectiveEditMaskTests.test_existing_filename_advances_all_artifact_versions) ... ok
+test_original_rhino_sha256 (test_axo_effective_edit_mask.AxoEffectiveEditMaskTests.test_original_rhino_sha256) ... ok
+test_output_is_binary_full_work_canvas (test_axo_effective_edit_mask.AxoEffectiveEditMaskTests.test_output_is_binary_full_work_canvas) ... ok
+test_4k_export_and_final_hard_rgba (test_canvas_alignment.CanvasAlignmentTests.test_4k_export_and_final_hard_rgba) ... ok
+test_export_rejects_unverified_work (test_canvas_alignment.CanvasAlignmentTests.test_export_rejects_unverified_work) ... ok
+test_landscape_uniform_scaling (test_canvas_alignment.CanvasAlignmentTests.test_landscape_uniform_scaling) ... ok
+test_mask_polygon_position (test_canvas_alignment.CanvasAlignmentTests.test_mask_polygon_position) ... ok
+test_nonuniform_or_cropped_transform_rejected (test_canvas_alignment.CanvasAlignmentTests.test_nonuniform_or_cropped_transform_rejected) ... ok
+test_odd_pixel_padding (test_canvas_alignment.CanvasAlignmentTests.test_odd_pixel_padding) ... ok
+test_original_and_existing_exports_are_not_overwritten (test_canvas_alignment.CanvasAlignmentTests.test_original_and_existing_exports_are_not_overwritten) ... ok
+test_portrait_uniform_scaling (test_canvas_alignment.CanvasAlignmentTests.test_portrait_uniform_scaling) ... ok
+test_three_layers_share_mapping (test_canvas_alignment.CanvasAlignmentTests.test_three_layers_share_mapping) ... ok
+test_wrong_layer_size_and_source_rejected (test_canvas_alignment.CanvasAlignmentTests.test_wrong_layer_size_and_source_rejected) ... ok
+test_cli_work_canvas_pixel_preservation_and_no_overwrite (test_landscape_assets.LandscapeAssetTests.test_cli_work_canvas_pixel_preservation_and_no_overwrite) ... ok
+test_order_opacity_and_regional_clip (test_landscape_assets.LandscapeAssetTests.test_order_opacity_and_regional_clip) ... ok
+test_reject_opaque_and_wrong_region_position (test_landscape_assets.LandscapeAssetTests.test_reject_opaque_and_wrong_region_position) ... ok
+test_transform_asset_only (test_landscape_assets.LandscapeAssetTests.test_transform_asset_only) ... ok
+test_crown_permission_does_not_extend_to_trunk (test_landscape_layer_gate.LayerGateTests.test_crown_permission_does_not_extend_to_trunk) ... ok
+test_nonzero_alpha_at_canvas_edge_is_counted (test_landscape_layer_gate.LayerGateTests.test_nonzero_alpha_at_canvas_edge_is_counted) ... ok
+test_rejects_missing_or_empty_parts (test_landscape_layer_gate.LayerGateTests.test_rejects_missing_or_empty_parts) ... ok
+test_shadow_failure_is_visible_even_when_crown_passes (test_landscape_layer_gate.LayerGateTests.test_shadow_failure_is_visible_even_when_crown_passes) ... ok
+test_line_detection_leaves_neutral_and_green (test_material_b_final.MaterialBTests.test_line_detection_leaves_neutral_and_green) ... ok
+test_material_and_line_permissions_remain_disjoint (test_material_b_final.MaterialBTests.test_material_and_line_permissions_remain_disjoint) ... ok
+test_alpha_change (test_protection.ProtectionTests.test_alpha_change) ... ok
+test_composite_does_not_overwrite_existing_file (test_protection.ProtectionTests.test_composite_does_not_overwrite_existing_file) ... ok
+test_composite_white_gray_black (test_protection.ProtectionTests.test_composite_white_gray_black) ... ok
+test_dimension_mismatch (test_protection.ProtectionTests.test_dimension_mismatch) ... ok
+test_empty_and_gray_only_mask (test_protection.ProtectionTests.test_empty_and_gray_only_mask) ... ok
+test_make_mask_from_marked_coordinates (test_protection.ProtectionTests.test_make_mask_from_marked_coordinates) ... ok
+test_mask_required (test_protection.ProtectionTests.test_mask_required) ... ok
+test_reject_empty_and_example_configs (test_protection.ProtectionTests.test_reject_empty_and_example_configs) ... ok
+test_rgb_change (test_protection.ProtectionTests.test_rgb_change) ... ok
+test_wrong_image_format (test_protection.ProtectionTests.test_wrong_image_format) ... ok
+
+----------------------------------------------------------------------
+Ran 37 tests in 18.098s
+
+OK

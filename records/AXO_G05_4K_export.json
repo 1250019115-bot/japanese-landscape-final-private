@@ -1,0 +1,73 @@
+{
+  "view": "axo",
+  "status": "released",
+  "accepted_source_sha256": "70fe8ce2594c5a7a274eae2e87b9d032a030d9f643ff948a9997f5259ce81a22",
+  "acceptance_manifest": "config/axo_release_01/accepted_scene.json",
+  "acceptance_manifest_sha256": "bb4b68ebd724109b0f0e8d00ace6deccc7ef3e4e8f03857e44ce2a21cfa3453d",
+  "work_size": [
+    1920,
+    1080
+  ],
+  "output_size": [
+    3840,
+    2160
+  ],
+  "format": "PNG",
+  "mode": "RGBA",
+  "factor": 2,
+  "aspect_ratio": "16:9",
+  "native_4k": false,
+  "method": "2x bicubic on the accepted work image; restrict edits to its exact 2x delta; render protected geometry from the original source transform",
+  "output_sha256": "836a0885fe42f37b90a4325f9df1c8cf83a05129b39dc9655d3fbfa5c9979749",
+  "bytes": 2119541,
+  "pixel_audit": {
+    "entire_frame_rgba_matches_reconstruction": true,
+    "total_pixels_examined": 8294400,
+    "work_changed_px": 12540,
+    "final_active_mask_px": 50021,
+    "final_changed_vs_locked_reference_px": 49737,
+    "direct_geometry_priority_edge_px": 139,
+    "hard_geometry": {
+      "checked_px": 1318938,
+      "rgba_changes": 0
+    },
+    "geometry_categories": {
+      "buildings": {
+        "checked_px": 1268209,
+        "rgba_changes": 0
+      },
+      "roads": {
+        "checked_px": 29915,
+        "rgba_changes": 0
+      },
+      "site_boundary": {
+        "checked_px": 26114,
+        "rgba_changes": 0
+      }
+    },
+    "protected_rgba_changes": {
+      "outside_scope": 0,
+      "retained": 0,
+      "absolute": 0,
+      "circulation": 0,
+      "additional_circulation": 0,
+      "reference_lines": 0,
+      "west_and_primary_hold": 0,
+      "f07_reference": 0,
+      "tier2_unused": 0
+    },
+    "active_vs_accepted_upscale_rgba_changes": 0
+  },
+  "proof": {
+    "hard_geometry": {
+      "path": "outputs/protected/axo_release_01/hard_geometry.png",
+      "sha256": "857cbe0402529c2dc7904ab8d449914e9c36b2f445fe95bbdf8a5ad1776ddc28",
+      "area_px": 1318938
+    },
+    "active_final": {
+      "path": "outputs/protected/axo_release_01/active_final.png",
+      "sha256": "ed6188c718f547cc745421a10d8b351842b55ad8d8fb5e7db70722f53fc64d50",
+      "area_px": 50021
+    }
+  }
+}

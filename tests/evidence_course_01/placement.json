@@ -1,0 +1,18 @@
+{
+  "view": "axo",
+  "canvas_size": [
+    1920,
+    1080
+  ],
+  "assets": [
+    {
+      "file": "T01_01.png",
+      "region": "E01",
+      "scale": 0.02226027397260274,
+      "position_px": [
+        1047,
+        808
+      ]
+    }
+  ]
+}

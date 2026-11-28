@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "status": "ready",
+  "view": "axo",
+  "method": "centered_contain",
+  "coordinate_system": "pixel_edges_top_left",
+  "padding_rgba": [
+    255,
+    255,
+    255,
+    255
+  ],
+  "source_sha256": "c3608a7d5a9d5e4fa3136b207b224b672b511646bb0cb9efd28ab6e969031cae",
+  "source_size": [
+    1352,
+    1297
+  ],
+  "canvases": {
+    "work": {
+      "size": [
+        1920,
+        1080
+      ],
+      "scale": 0.8326908249807248,
+      "offset": [
+        397.1010023130301,
+        0
+      ]
+    },
+    "final": {
+      "size": [
+        3840,
+        2160
+      ],
+      "scale": 1.6653816499614496,
+      "offset": [
+        794.2020046260602,
+        0
+      ]
+    }
+  },
+  "source_path": "inputs/axo_original_rhino.png",
+  "source_format": "PNG",
+  "source_mode": "RGBA"
+}
